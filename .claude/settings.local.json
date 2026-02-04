@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:sepolia.basescan.org)",
+      "WebFetch(domain:api-sepolia.basescan.org)",
+      "Bash(npm install)",
+      "Bash(npm run build:*)"
+    ]
+  }
+}
